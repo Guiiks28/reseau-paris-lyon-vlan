@@ -18,8 +18,6 @@ Maquette Packet Tracer d'une PME fictive répartie sur deux sites, Paris et Lyon
 
 Chaque copieur est placé dans le VLAN de ses utilisateurs afin de conserver l'impression malgré l'absence de routage inter-VLAN. Les trunks 802.1Q sont restreints aux VLAN nécessaires sur chaque liaison, avec le VLAN 999 en natif. Les ports inutilisés sont désactivés et parqués dans le VLAN 999. Sécurisation de base : hostname distinct par switch, mots de passe enable, console et VTY, chiffrement des mots de passe, bannière, descriptions d'interfaces.
 
-Note : sur la capture de topologie, les switches portent encore leurs noms d'origine (Switch1-CRParis, etc.) ; ils ont été renommés SW-CR-Paris, SW-ADM-Paris, etc. lors de la configuration, comme le montrent les captures CLI.
-
 ## Topologie
 
 ![Topologie Paris-Lyon](captures/01-topologie-paris-lyon.png)
